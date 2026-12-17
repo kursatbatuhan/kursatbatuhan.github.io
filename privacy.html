@@ -14,7 +14,11 @@
 <ul>
   <li>When the owner connects a YouTube channel, Google gives the app an access token. The app uses it only to read
   the connected channel's name and to upload videos, with their titles, descriptions and publish times, to that channel.</li>
-  <li>The token is stored encrypted on the owner's computer. It is never sent anywhere except to Google's own servers.</li>
+  <li>When the owner connects a TikTok account, TikTok gives the app an access token (scopes user.info.basic and
+  video.upload). The app uses it only to read the account's display name and to send finished videos to that
+  account's TikTok inbox as drafts, which the owner then reviews and posts in the TikTok app.</li>
+  <li>Tokens are stored encrypted on the owner's computer. They are never sent anywhere except to Google's or
+  TikTok's own servers.</li>
 </ul>
 <h2>What it does not do</h2>
 <ul>
@@ -23,7 +27,8 @@
 </ul>
 <h2>Removing access</h2>
 <p>The owner can disconnect a channel in the app at any time, or revoke access at
-<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> (YouTube) or in the TikTok
+app under Settings and privacy → Security → Manage app permissions (TikTok).</p>
 <p>The app's use of information received from Google APIs adheres to the Google API Services User Data Policy,
 including the Limited Use requirements.</p>
 <h2>Contact</h2>
